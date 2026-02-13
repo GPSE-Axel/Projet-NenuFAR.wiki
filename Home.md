@@ -3,8 +3,8 @@
 ## Sujet : Commande des composants
 
 Après présentation du fichier [Comparatif composants.xlsx](https://github.com/GPSE-Axel/Projet-NenuFAR/blob/main/Comparatif%20composants.xlsx), les composants retenus sont : 
-> * Émetteur PLT133/T10W et récepteur PLR237/T10BK
-> * Émetteur HFBR-1412Z et récepteur HFBR-2412Z
+* Émetteur PLT133/T10W et récepteur PLR237/T10BK
+* Émetteur HFBR-1412Z et récepteur HFBR-2412Z
 
 Les premiers ont un faible coût mais correspondent aux caractéristiques voulues sur courte distance. Les deuxièmes, plus chers, sont adaptés à des distances plus importantes.
 
