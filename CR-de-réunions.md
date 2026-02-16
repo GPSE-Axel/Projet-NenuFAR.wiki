@@ -23,6 +23,6 @@ La commande est effectuée par l'observatoire de Nançay, qui la réceptionnera.
 
 ### Sujets : Commande, visite et point d'avancement
 
-Suite à un questionnement sur la réception de la commande, nous avons réalisé que nous avions eu une incompréhension quant à la commande des composants. La commande sera donc effectuée aujourd'hui (le 16/02) et nous maintenons la visite à l'Observatoire du 17/02. Dans le cas où la commande ne serait pas arrivée le 17/02, je viendrai la chercher le 18 ou 19 matin en venant à Polytech. 
+Suite à un questionnement sur la réception de la commande, nous avons réalisé que nous avions eu une incompréhension quant à la commande des composants. La commande sera donc effectuée aujourd'hui (le 16/02) et nous reportons la visite à l'Observatoire du 17/02 au 18/02. Dans le cas où la commande ne serait pas arrivée le 18/02, je viendrai la chercher le 19 ou 20 matin en venant à Polytech. 
 
 Concernant l'avancement, j'ai pu me renseigner sur les capacités de la Raspberry Pi 4 et j'en ai conclu qu'il était possible d'émettre (via SPI) mais pas de recevoir des données à la fréquence maximale souhaitée (16Mb/s). J'ai donc continué ma recherche avec l'ESP32 qui semble être capable d'émettre et de recevoir des données à une vitesse suffisante en passant  par le RMT (Remote Control Periphral). Je continuerai donc mes recherches dessus jusqu'à la réception des composants et testerai avec GBF et oscilloscopes l'émission et la réception de signaux de 16 Mb/s afin d'être prêt dès l'arrivée des composants.
