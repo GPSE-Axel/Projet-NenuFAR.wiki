@@ -11,7 +11,7 @@
 * Visite observatoire de Nançay
 * Préparation de la soutenance CDR
 
-#Le jeudi 19/02
+# Le jeudi 19/02
 * Préparation de la soutenance CDR
 * Passage de la soutenance CDR
 * Recherches sur la programmation du RMT d'une ESP32
