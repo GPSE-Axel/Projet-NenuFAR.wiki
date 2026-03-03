@@ -19,3 +19,7 @@
 # Le vendredi 20/02
 * Recherche sur les SFP
 * Imprévu sur la livraison : La livraison était incomplète, j'irai donc la chercher à mon retour de vacances.
+
+# Le lundi 02/03
+* Essais de communication via RMT sur ESP32
+* Récupération commande 
