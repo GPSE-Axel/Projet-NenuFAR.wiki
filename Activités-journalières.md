@@ -25,4 +25,15 @@
 * Essais de communication via RMT sur ESP32
 
 # Le mardi 03/03
-* Visualisation à l'oscilloscope d'un premier signal NRZ 16 Mb/s en utilisant le RMT de l'ESP32
+* Visualisation à l'oscilloscope d'un premier signal (0101) 16 Mb/s en utilisant le RMT de l'ESP32
+
+# Le mercredi 04/03
+* Le signal à 16 Mb/s n'est pas contrôlable -> dès que le signal à envoyer n'est plus 0101, le signal devient un 1 continu
+* Recherche de la limite de vitesse pratique en modifiant les paramètres dans le code
+
+# Le jeudi 05/03
+* Recherche de la limite de vitesse pratique en modifiant les paramètres dans le code
+* Atteinte d'une vitesse maximale contrôlable de 10 Mb/s
+
+# Le vendredi 06/03
+* Essai de réception d'un signal de 10 Mb/s
