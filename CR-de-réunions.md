@@ -26,3 +26,17 @@ La commande est effectuée par l'observatoire de Nançay, qui la réceptionnera.
 Suite à un questionnement sur la réception de la commande, nous avons réalisé que nous avions eu une incompréhension quant à la commande des composants. La commande sera donc effectuée aujourd'hui (le 16/02) et nous reportons la visite à l'Observatoire du 17/02 au 18/02. Dans le cas où la commande ne serait pas arrivée le 18/02, je viendrai la chercher le 19 ou 20 matin en venant à Polytech. 
 
 Concernant l'avancement, j'ai pu me renseigner sur les capacités de la Raspberry Pi 4 et j'en ai conclu qu'il était possible d'émettre (via SPI) mais pas de recevoir des données à la fréquence maximale souhaitée (16Mb/s). J'ai donc continué ma recherche avec l'ESP32 qui semble être capable d'émettre et de recevoir des données à une vitesse suffisante en passant  par le RMT (Remote Control Periphral). Je continuerai donc mes recherches dessus jusqu'à la réception des composants et testerai avec GBF et oscilloscopes l'émission et la réception de signaux de 16 Mb/s afin d'être prêt dès l'arrivée des composants.
+
+
+# CR de réunion du 09/03: 
+
+## Réunion hebdomadaire
+
+### Sujet : Avancement et réception commande
+
+Concernant la réception de la commande, un dernier colis FS est arrivé. J'irai le chercher demain (le 10/03) matin à 9h. 
+Aujourd'hui, je ferai l'inventaire des composants reçus afin de m'assurer que nous avons bien tous les composants.
+
+Au sujet de l'avancement, j'ai pu confirmer qu'il était possible d'utiliser une ESP32, cependant, on ne pourra atteindre que 10 Mb/s (en place des 16 espérés). En fonction du temps disponible, j'essaierai de trouver un autre microcontrôleur permettant d'atteindre le débit voulu.
+J'ai donc pu effectuer la transmission et ai presque fini la réception d'un signal à 10Mb/s en utilisant la technologie RMT de l'ESP32.
+
