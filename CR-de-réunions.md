@@ -48,6 +48,9 @@ J'ai donc pu effectuer la transmission et ai presque fini la réception d'un sig
 ### Sujet : Avancement
 
 Lors de la semaine passée, j'ai pu réaliser le schéma électrique de la carte sur EasyEDA. Utiliser EasyEDA m'a permis de faciliter la réalisation d'un premier routage. Le schéma est séparé en 4 "modules", un par émetteur ou récepteur. 
+
 Les HFBR fonctionnent en 5V, il faut donc rehausser la tension d'entrée de l'émetteur à l'aide d'un transistor. Du côté de la réception, on utilise VCC (3,3V) en référence sur le pin de données. On utilise également des capacités de découplage pour les 2 HFBR. 
 Concernant les PLT et PLR, on utilise des capacités de découplage, ainsi qu'une inductance en entrée du VCC (3,3V) pour le PLR.
 Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB.
+
+Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-03-16.pdf](Schematic_Projet-indus_2026-03-16.pdf)
