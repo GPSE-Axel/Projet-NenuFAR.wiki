@@ -40,3 +40,14 @@ Aujourd'hui, je ferai l'inventaire des composants reçus afin de m'assurer que n
 Au sujet de l'avancement, j'ai pu confirmer qu'il était possible d'utiliser une ESP32, cependant, on ne pourra atteindre que 10 Mb/s (en place des 16 espérés). En fonction du temps disponible, j'essaierai de trouver un autre microcontrôleur permettant d'atteindre le débit voulu.
 J'ai donc pu effectuer la transmission et ai presque fini la réception d'un signal à 10Mb/s en utilisant la technologie RMT de l'ESP32.
 
+
+# CR de réunion du 16/03: 
+
+## Réunion hebdomadaire
+
+### Sujet : Avancement
+
+Lors de la semaine passée, j'ai pu réaliser le schéma électrique de la carte sur EasyEDA. Utiliser EasyEDA m'a permis de faciliter la réalisation d'un premier routage. Le schéma est séparé en 4 "modules", un par émetteur ou récepteur. 
+Les HFBR fonctionnent en 5V, il faut donc rehausser la tension d'entrée de l'émetteur à l'aide d'un transistor. Du côté de la réception, on utilise VCC (3,3V) en référence sur le pin de données. On utilise également des capacités de découplage pour les 2 HFBR. 
+Concernant les PLT et PLR, on utilise des capacités de découplage, ainsi qu'une inductance en entrée du VCC (3,3V) pour le PLR.
+Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB.
