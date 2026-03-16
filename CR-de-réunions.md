@@ -53,4 +53,4 @@ Les HFBR fonctionnent en 5V, il faut donc rehausser la tension d'entrée de l'é
 Concernant les PLT et PLR, on utilise des capacités de découplage, ainsi qu'une inductance en entrée du VCC (3,3V) pour le PLR.
 Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB.
 
-Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-03-16.pdf](Schematic_Projet-indus_2026-03-16.pdf)
+Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-03-16.pdf](https://github.com/GPSE-Axel/Projet-NenuFAR/blob/main/Schematic_Projet-indus_2026-03-16.pdf)
