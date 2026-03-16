@@ -40,6 +40,7 @@
 
 # Le lundi 09/03
 * Réception d'un signal 10Mb/s propre 
+* Réunion hebdomadaire
 
 # Le mardi 10/03
 * Étude du schéma électrique nécessaire pour les HFBR et les PLT/PLR
@@ -56,3 +57,5 @@
 
 # Le lundi 16/03
 * Modification du schéma et du routage
+* Réunion hebdomadaire
+* Modification/optimisation du routage suite à la réunion hebdomadaire et à un point avec M. Weber
