@@ -51,6 +51,9 @@ Lors de la semaine passée, j'ai pu réaliser le schéma électrique de la carte
 
 Les HFBR fonctionnent en 5V, il faut donc rehausser la tension d'entrée de l'émetteur à l'aide d'un transistor. Du côté de la réception, on utilise VCC (3,3V) en référence sur le pin de données. On utilise également des capacités de découplage pour les 2 HFBR. 
 Concernant les PLT et PLR, on utilise des capacités de découplage, ainsi qu'une inductance en entrée du VCC (3,3V) pour le PLR.
-Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB.
+
+Après avoir vu le routage, M. Viou a noté qu'il faudrait certainement élargir les piste VCC (3,3V) et 5V.
+
+Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB. La réalisation du PCB ne se fera qu'après vérification du fonctionnement sur breadboard, et après vérification du routage par M. Weber et Mme. Novello.
 
 Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-03-16.pdf](https://github.com/GPSE-Axel/Projet-NenuFAR/blob/main/Schematic_Projet-indus_2026-03-16.pdf)
