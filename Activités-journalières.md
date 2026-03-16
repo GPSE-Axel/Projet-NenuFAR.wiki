@@ -37,3 +37,22 @@
 
 # Le vendredi 06/03
 * Essai de réception d'un signal de 10 Mb/s
+
+# Le lundi 09/03
+* Réception d'un signal 10Mb/s propre 
+
+# Le mardi 10/03
+* Étude du schéma électrique nécessaire pour les HFBR et les PLT/PLR
+
+# Le mercredi 11/03
+* Réalisation d'un premier schéma électrique et calcul des résistances nécessaires
+
+# Le jeudi 12/03
+* Modification du schéma électrique
+* Début de routage
+
+# Le vendredi 13/03
+* Finalisation du routage
+
+# Le lundi 16/03
+* Modification du schéma et du routage
