@@ -57,3 +57,13 @@ Après avoir vu le routage, M. Viou a noté qu'il faudrait certainement élargir
 Il a également été évoqué l'éventualité de remplacer l'ESP32 par une Raspberry PICO pour augmenter le débit de donnée, mais cela reste secondaire. La prochaine étape est de tester le circuit électrique sur breadboard et ensuite de réaliser le PCB. La réalisation du PCB ne se fera qu'après vérification du fonctionnement sur breadboard, et après vérification du routage par M. Weber et Mme. Novello.
 
 Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-03-16.pdf](https://github.com/GPSE-Axel/Projet-NenuFAR/blob/main/Schematic_Projet-indus_2026-03-16.pdf)
+
+# CR de réunion du 23/03: 
+
+## Réunion hebdomadaire
+
+### Sujet : Avancement et fiche technique
+
+J'ai pu exposer l'avancement du projet au niveau des tests effectués sur le circuit afin de vérifier son bon fonctionnement avant la réalisation du PCB. Le circuit a été réalisé sur breadboard et sur carte à trous. Malgré quelques difficultés, les tests ont été concluants en nous arrivons à envoyer et recevoir des signaux sur les HFBR ainsi que sur la technologie TosLink.
+
+Nous avons aussi évoqué la fiche technique et elle sera rédigée en anglais.
