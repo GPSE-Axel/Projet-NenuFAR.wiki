@@ -59,3 +59,19 @@
 * Modification du schéma et du routage
 * Réunion hebdomadaire
 * Modification/optimisation du routage suite à la réunion hebdomadaire et à un point avec M. Weber
+
+# Le mardi 17/03
+* Récupération des composants auprès du technicien
+* Réalisation du circuit des HFBR sur breadboard et carte à trous (résultats non concluants)
+
+# Le mercredi 18/03
+* Tests pour faire fonctionner l'émetteur HFBR
+* Modification de la valeur de la résistance 5V-collecteur
+* Test émetteur et récepteur HFBR concluants
+
+# Le jeudi 19/03
+* Réalisation du circuit TosLink sur breadboard
+* Problème avec la fibre (ne se clipse pas)
+
+# Le vendredi 20/03
+* Utilisation d'un câble TosLink perso pour confirmer que le circuit fonctionne
