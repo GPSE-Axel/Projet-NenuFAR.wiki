@@ -87,6 +87,7 @@
 * Planification de la gravure du PCB au lendemain matin
 * Récupération des composants CMS 
 * Écriture de la fiche technique
+* Ajout des photos du circuit sur breadboard sur le github
 
 # Le mercredi 25/03
 * 
