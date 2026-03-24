@@ -75,3 +75,18 @@
 
 # Le vendredi 20/03
 * Utilisation d'un câble TosLink perso pour confirmer que le circuit fonctionne
+
+# Le lundi 23/03
+* Réunion hebdomadaire
+* Modification du schéma et du routage en fonction des composants disponibles
+* Confirmation du bon fonctionnement du schéma électrique sur breadboard après une erreur sur l'émission du TosLink (l'erreur venait d'un défaut du composant suite à une erreur de branchement)
+* Impossibilité de joindre Mme. Novello pour la réalisation du PCB
+
+# Le mardi 24/03
+* Réponse de Mme. Novello et vérification du routage
+* Planification de la gravure du PCB au lendemain matin
+* Récupération des composants CMS 
+* Écriture de la fiche technique
+
+# Le mercredi 25/03
+* 
