@@ -90,4 +90,12 @@
 * Ajout des photos du circuit sur breadboard sur le github
 
 # Le mercredi 25/03
-* 
+* Gravure du PCB
+* Vérification des continuités
+* Soudure des composants et re-vérification des continuités
+* Premier test émetteur concluant pour le TosLink et non concluant pour le HFBR
+
+# Le jeudi 26/03
+* Test émetteur concluant pour le HFBR
+* Test récepteur concluant pour le TosLink et le HFBR 
+
