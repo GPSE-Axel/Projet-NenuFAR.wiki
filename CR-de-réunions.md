@@ -67,3 +67,18 @@ Le fichier du schéma électrique est le suivant : [Schematic_Projet-indus_2026-
 J'ai pu exposer l'avancement du projet au niveau des tests effectués sur le circuit afin de vérifier son bon fonctionnement avant la réalisation du PCB. Le circuit a été réalisé sur breadboard et sur carte à trous. Malgré quelques difficultés, les tests ont été concluants en nous arrivons à envoyer et recevoir des signaux sur les HFBR ainsi que sur la technologie TosLink.
 
 Nous avons aussi évoqué la fiche technique et elle sera rédigée en anglais.
+
+
+# CR de réunion du 30/03: 
+
+## Réunion hebdomadaire
+
+### Sujet : Avancement et présence soutenance
+
+Depuis la dernière réunion, la carte a été gravée, débuguée, les composants ont été soudés et les tests électriques ont été effectués. Les émetteurs et récepteurs ont été testés et fonctionnent correctement (envoi et réception d'un état haut et d'un état bas). Une fois utilisés avec l'ESP32 à quelques Mb/s, les données reçues sont incorrectes. En liant directement les pins d'émission et de réception électriquement, il reste quelques erreurs, mais elles sont moins nombreuses. J'ai donc ensuite testé l'émission avec un GBF à quelques Mb/s et j'ai observé la réception à l'oscilloscope. Les observations étaient correctes. 
+
+Les mesures ont été faites avec 5 m de fibre pour le TosLink, et 2 m de fibre pour les HFBR. M. Viou m'a informé que le TosLink ne serait pas utilisé sur plus de 5 m et n'était donc pas utile de faire des mesures sur de plus grandes distances. Concernant les HFBR, il serait intéressant de faire d'autres mesures sur de plus grandes distances.
+
+J'effectuerai donc les mesures sur plus grande distance avec les HFBR dans la semaine.
+
+Je rédigerai également la fiche technique aujourd'hui et la rendrai à M. Weber demain.
