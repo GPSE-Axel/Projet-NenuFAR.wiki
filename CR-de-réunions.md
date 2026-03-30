@@ -82,3 +82,5 @@ Les mesures ont été faites avec 5 m de fibre pour le TosLink, et 2 m de fibre 
 J'effectuerai donc les mesures sur plus grande distance avec les HFBR dans la semaine.
 
 Je rédigerai également la fiche technique aujourd'hui et la rendrai à M. Weber demain.
+
+Concernant la soutenance, M. Viou, ainsi que M. Berthet (tuteur de Cédric et Mustafa) seront présents pour les soutenances dès la première soutenance à 9h30. Ils ont été informés du lieu (site Galilée en F207) ainsi que de l'heure.
