@@ -98,4 +98,9 @@
 # Le jeudi 26/03
 * Test émetteur concluant pour le HFBR
 * Test récepteur concluant pour le TosLink et le HFBR 
+* Tests débit normal (qlq Mb/s) avec la carte ESP32 non concluants avec le TosLink et les HFBR
+
+# Le vendredi 27/03
+* Tests débit normal (qlq Mb/s) avec GFB et oscilloscope concluants avec le TosLink et les HFBR
+
 
